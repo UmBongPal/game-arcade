@@ -33,4 +33,12 @@ window.GAMES = [
     emoji: "🧱",
     tags: ["퍼즐"],
   },
+  {
+    title: "Neon Pinball",
+    desc: "플리퍼로 공을 튕겨 범퍼를 맞히고, 소용돌이 구멍 두 곳을 모두 채워 잭팟을 노려보세요!",
+    url: "https://neon-pinball-czk.pages.dev/",
+    image: "images/neon-pinball.jpg",
+    emoji: "🪩",
+    tags: ["핀볼", "아케이드"],
+  },
 ];
