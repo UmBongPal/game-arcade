@@ -38,7 +38,7 @@ Cloudflare Pages(`*.pages.dev`)에 올린 웹게임들을 카드(사진 + 설명
    - Framework preset: **None**
    - Build command: *(비워둠)*
    - Build output directory: `/`
-4. Save and Deploy → `https://game-arcade.pages.dev` 주소가 생깁니다
+4. Save and Deploy → `https://game-arcade-6ho.pages.dev` 주소가 생깁니다
 
 **방법 B: 직접 업로드**
 - 대시보드 → **Create → Pages → Upload assets** 에서 폴더 통째로 드래그
@@ -51,10 +51,10 @@ Cloudflare Pages(`*.pages.dev`)에 올린 웹게임들을 카드(사진 + 설명
    - 승인된 리디렉션 URI: `https://<프로젝트ID>.supabase.co/auth/v1/callback`
 4. Supabase **Authentication → Providers → Google** 활성화 후 Client ID / Secret 입력
 5. Supabase **Authentication → URL Configuration**
-   - Site URL: `https://game-arcade.pages.dev`
+   - Site URL: `https://game-arcade-6ho.pages.dev`
    - Redirect URLs:
-     - `https://game-arcade.pages.dev/**`
-     - `https://*.game-arcade.pages.dev/**` (Cloudflare 미리보기 배포 주소용)
+     - `https://game-arcade-6ho.pages.dev/**`
+     - `https://*.game-arcade-6ho.pages.dev/**` (Cloudflare 미리보기 배포 주소용)
      - `http://localhost:5500/**` (로컬 테스트용)
 
 ## 참고

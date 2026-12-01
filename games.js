@@ -4,41 +4,33 @@
 //  title : 상자에 표시될 게임 이름
 //  desc  : 짧은 설명 (2~3줄 정도)
 //  url   : Cloudflare Pages 주소  예) https://프로젝트이름.pages.dev/
-//  image : 썸네일 사진 경로 (images 폴더에 넣고 "images/파일명.png")
+//  image : 썸네일 사진 경로 (images 폴더에 넣고 "images/파일명.jpg")
 //          또는 전체 URL. 비워두면 emoji + 색상 배경이 대신 표시됩니다.
 //  emoji : 사진이 없을 때 보여줄 아이콘
 //  tags  : 장르 태그 (선택)
 window.GAMES = [
   {
-    title: "Snake Rush",
-    desc: "방향키로 뱀을 움직여 먹이를 먹고 점점 길어지세요. 벽과 꼬리에 닿으면 끝!",
-    url: "https://snake-game.pages.dev/",
-    image: "",
-    emoji: "🐍",
-    tags: ["아케이드", "1인"],
+    title: "별빛 탄막기",
+    desc: "쏟아지는 별빛 탄막을 피하며 적을 격추하는 슈팅 게임. Z로 샷, X로 봄, Shift로 저속 이동!",
+    url: "https://starlight-barrage-pages.pages.dev/",
+    image: "images/starlight-barrage.jpg",
+    emoji: "🌟",
+    tags: ["슈팅", "탄막"],
   },
   {
-    title: "Block Breaker",
-    desc: "패들로 공을 튕겨 벽돌을 모두 깨는 클래식 스타일 게임.",
-    url: "https://block-breaker.pages.dev/",
-    image: "",
+    title: "반딧불 미로",
+    desc: "반딧불이 루미가 되어 밤 정원의 꽃가루를 모으세요. 등불꽃을 먹으면 도깨비불을 거꾸로 잡을 수 있어요.",
+    url: "https://firefly-maze.pages.dev/",
+    image: "images/firefly-maze.jpg",
+    emoji: "✨",
+    tags: ["미로", "아케이드"],
+  },
+  {
+    title: "BLOCKFALL",
+    desc: "떨어지는 블록을 회전시켜 줄을 채우고 지우는 낙하 블록 퍼즐. 홀드와 하드 드롭 지원.",
+    url: "https://cf-webgame-tetris.pages.dev/",
+    image: "images/blockfall.jpg",
     emoji: "🧱",
-    tags: ["아케이드"],
-  },
-  {
-    title: "Memory Cards",
-    desc: "뒤집힌 카드의 짝을 최대한 빨리 맞춰 보세요. 기억력 테스트!",
-    url: "https://memory-cards.pages.dev/",
-    image: "",
-    emoji: "🃏",
     tags: ["퍼즐"],
-  },
-  {
-    title: "Jump Runner",
-    desc: "장애물을 점프로 피하며 최대한 멀리 달리는 러너 게임.",
-    url: "https://jump-runner.pages.dev/",
-    image: "",
-    emoji: "🏃",
-    tags: ["러너", "액션"],
   },
 ];
