@@ -130,6 +130,7 @@
           </div>
           <div class="body">
             <h3>${esc(g.title)}</h3>
+            ${g.notice ? `<p class="notice">${esc(g.notice)}</p>` : ""}
             <p>${esc(g.desc)}</p>
             ${tags ? `<div class="tags">${tags}</div>` : ""}
           </div>

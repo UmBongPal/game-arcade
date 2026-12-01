@@ -2,6 +2,7 @@
 // 게임을 추가하려면 아래 배열에 { ... } 블록을 하나 더 넣으면 됩니다.
 //
 //  title : 상자에 표시될 게임 이름
+//  notice: 설명 위에 작게 표시할 안내 문구 (선택)
 //  desc  : 짧은 설명 (2~3줄 정도)
 //  url   : Cloudflare Pages 주소  예) https://프로젝트이름.pages.dev/
 //  image : 썸네일 사진 경로 (images 폴더에 넣고 "images/파일명.jpg")
@@ -11,6 +12,7 @@
 window.GAMES = [
   {
     title: "별빛 탄막기",
+    notice: "비영리이며 탄막기는 동방프로젝트를 참고로 하여 제작",
     desc: "쏟아지는 별빛 탄막을 피하며 적을 격추하는 슈팅 게임. Z로 샷, X로 봄, Shift로 저속 이동!",
     url: "https://starlight-barrage-pages.pages.dev/",
     image: "images/starlight-barrage.jpg",
