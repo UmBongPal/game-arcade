@@ -12,7 +12,7 @@
 window.GAMES = [
   {
     title: "별빛 탄막기",
-    notice: "비영리이며 탄막기는 동방프로젝트를 참고로 하여 제작",
+    notice: "비영리이며 동방프로젝트를 참고로 하여 제작",
     desc: "쏟아지는 별빛 탄막을 피하며 적을 격추하는 슈팅 게임. Z로 샷, X로 봄, Shift로 저속 이동!",
     url: "https://starlight-barrage-pages.pages.dev/",
     image: "images/starlight-barrage.jpg",
