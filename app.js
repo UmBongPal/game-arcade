@@ -90,6 +90,8 @@
     store.del(GUEST_KEY);
     if (sb && user && user.type === "google") await sb.auth.signOut();
     setUser(null);
+    window.scrollTo({ top: 0 });
+    showLogin();
   });
 
   // ---------- 게임 카드 ----------
