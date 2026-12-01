@@ -34,6 +34,7 @@
     user = next;
     document.body.classList.toggle("locked", !user);
     $("userBox").hidden = !user;
+    $("loginBtn").hidden = !!user;
     if (user) {
       $("userName").textContent = user.type === "guest" ? "게스트" : user.name;
       const av = $("userAvatar");
@@ -77,6 +78,8 @@
     store.set(GUEST_KEY, "1");
     setUser({ type: "guest" });
   });
+
+  $("loginBtn").addEventListener("click", () => { pendingUrl = null; showLogin(); });
 
   $("closeLogin").addEventListener("click", () => { pendingUrl = null; hideLogin(); });
   $("loginOverlay").addEventListener("click", (e) => {
